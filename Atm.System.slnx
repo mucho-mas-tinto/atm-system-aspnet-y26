@@ -1,0 +1,47 @@
+﻿<Solution>
+  <Folder Name="/common/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/docker/">
+    <File Path="docker\docker-compose.yaml" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/console-client/">
+    <Project Path="src\console-client\ATM.Cli\ATM.Cli.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/console-client/Application/">
+    <Project Path="src\console-client\ATM.Cli.Application.Abstractions\ATM.Cli.Application.Abstractions.csproj" Type="Classic C#" />
+    <Project Path="src\console-client\ATM.Cli.Application.Contracts\ATM.Cli.Application.Contracts.csproj" Type="Classic C#" />
+    <Project Path="src\console-client\ATM.Cli.Application.Models\ATM.Cli.Application.Models.csproj" Type="Classic C#" />
+    <Project Path="src\console-client\ATM.Cli.Application\ATM.Cli.Application.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/console-client/Infrastructure/">
+    <Project Path="src\console-client\ATM.Cli.Infrastructure\ATM.Cli.Infrastructure.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/console-client/Presentation/">
+    <Project Path="src\console-client\ATM.Cli.Presentation\ATM.Cli.Presentation.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/service/">
+    <Project Path="src\service\ATM.System.WebApplication\ATM.System.WebApplication.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/service/Application/">
+    <Project Path="src\service\ATM.System.Application.Abstractions\ATM.System.Application.Abstractions.csproj" Type="Classic C#" />
+    <Project Path="src\service\ATM.System.Application.Contracts\ATM.System.Application.Contracts.csproj" Type="Classic C#" />
+    <Project Path="src\service\ATM.System.Application\ATM.System.Application.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/service/Domain/">
+    <Project Path="src\service\ATM.System.Domain\ATM.System.Domain.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/service/Infrastructure/">
+    <Project Path="src\service\ATM.System.Infrastructure.Persistence\ATM.System.Infrastructure.Persistence.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/src/service/Presentation/">
+    <Project Path="src\service\ATM.System.Presentation.Http\ATM.System.Presentation.Http.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests\ATM.System.Tests\ATM.System.Tests.csproj" Type="Classic C#" />
+  </Folder>
+</Solution>

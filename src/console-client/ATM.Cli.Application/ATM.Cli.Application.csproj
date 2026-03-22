@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\ATM.Cli.Application.Abstractions\ATM.Cli.Application.Abstractions.csproj" />
+    <ProjectReference Include="..\ATM.Cli.Application.Contracts\ATM.Cli.Application.Contracts.csproj" />
+    <ProjectReference Include="..\ATM.Cli.Application.Models\ATM.Cli.Application.Models.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+</Project>

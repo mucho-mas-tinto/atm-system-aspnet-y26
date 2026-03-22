@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+        <PackageReference Include="coverlet.collector" />
+        <PackageReference Include="Microsoft.NET.Test.Sdk" />
+        <PackageReference Include="Moq" />
+        <PackageReference Include="xunit" />
+        <PackageReference Include="xunit.runner.visualstudio" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\src\ATM.System.Application.Abstractions\ATM.System.Application.Abstractions.csproj" />
+      <ProjectReference Include="..\..\src\ATM.System.Application\ATM.System.Application.csproj" />
+      <ProjectReference Include="..\..\src\ATM.System.Domain\ATM.System.Domain.csproj" />
+      <ProjectReference Include="..\..\src\service\ATM.System.Application.Abstractions\ATM.System.Application.Abstractions.csproj" />
+      <ProjectReference Include="..\..\src\service\ATM.System.Application.Contracts\ATM.System.Application.Contracts.csproj" />
+      <ProjectReference Include="..\..\src\service\ATM.System.Application\ATM.System.Application.csproj" />
+      <ProjectReference Include="..\..\src\service\ATM.System.Domain\ATM.System.Domain.csproj" />
+    </ItemGroup>
+
+</Project>
